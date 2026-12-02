@@ -12,7 +12,6 @@ class Solution {
             hashHay = (hashHay + ((haystack.charAt(i) - 'a' + 1) * pright) % mod) % mod;
             pright = (pright * p) % mod;
         }
-        ArrayList<Integer> ans = new ArrayList<>();
         for (int i = 0; i <= n - m; i++) {
             if (hashneedle == hashHay &&
                     haystack.substring(i, i + m).equals(needle)) {
